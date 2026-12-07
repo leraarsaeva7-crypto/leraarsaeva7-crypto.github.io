@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Интернет-магазин техники и электроники TechStore">
+    <title>TechStore — интернет-магазин техники</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">Tech<span>Store</span></a>
+            <p class="header-description">
+                Техника для жизни и работы
+            </p>
+            <div class="header-contacts">
+                <span>☎ +7 (902) 454-75-67</span>
+                <span>Ежедневно: 9:00–21:00</span>
+            </div>
+        </div>
+    </header>
+    <!-- Навигация -->
+    <nav class="navigation">
+        <div class="container nav-content">
+            <a href="#catalog">Каталог</a>
+            <a href="#computers">Компьютеры</a>
+            <a href="#phones">Смартфоны</a>
+            <a href="#accessories">Аксессуары</a>
+            <a href="#contacts">Контакты</a>
+        </div>
+    </nav>
+    <!-- Основное содержимое -->
+    <main class="container main-layout">
+        <div class="main-content">
+            <section class="welcome">
+                <h1>Добро пожаловать в TechStore!</h1>
+                <p>
+                    Выбирайте качественную технику по доступным ценам.
+                    Большой ассортимент электроники для дома, учёбы и работы.
+                </p>
+            </section>
+            <!-- Каталог товаров -->
+            <section class="catalog" id="catalog">
+                <h2>Популярные товары</h2>
+                <div class="products">
+                    <article class="product-card" id="computers">
+                        <img
+                            src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+                            alt="Ноутбук"
+                        >
+                        <div class="product-info">
+                            <h3>Ноутбук Lenovo IdeaPad</h3>
+                            <p>Современный ноутбук для работы и учёбы.</p>
+                            <div class="product-bottom">
+                                <span class="price">59 990 ₽</span>
+                                <a href="#cart" class="buy-button">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card" id="phones">
+                        <img
+                            src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+                            alt="Смартфон"
+                        >
+                        <div class="product-info">
+                            <h3>Смартфон Samsung Galaxy</h3>
+                            <p>Яркий экран, отличная камера и высокая скорость.</p>
+                            <div class="product-bottom">
+                                <span class="price">42 990 ₽</span>
+                                <a href="#cart" class="buy-button">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card" id="accessories">
+                        <img
+                            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                            alt="Наушники"
+                        >
+                        <div class="product-info">
+                            <h3>Наушники JBL Tune</h3>
+                            <p>Комфортные наушники с качественным звучанием.</p>
+                            <div class="product-bottom">
+                                <span class="price">5 490 ₽</span>
+                                <a href="#cart" class="buy-button">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+                            alt="Наручные часы"
+                        >
+                        <div class="product-info">
+                            <h3>Умные часы Smart Watch</h3>
+                            <p>Следите за активностью и оставайтесь на связи.</p>
+                            <div class="product-bottom">
+                                <span class="price">8 990 ₽</span>
+                                <a href="#cart" class="buy-button">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600"
+                            alt="Беспроводные наушники"
+                        >
+                        <div class="product-info">
+                            <h3>Беспроводные наушники</h3>
+                            <p>Удобная гарнитура для музыки и звонков.</p>
+                            <div class="product-bottom">
+                                <span class="price">3 990 ₽</span>
+                                <a href="#cart" class="buy-button">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1526738549149-8e07eca6c147?w=600"
+                            alt="Компьютерная мышь"
+                        >
+                        <div class="product-info">
+                            <h3>Компьютерная мышь</h3>
+                            <p>Точная и удобная мышь для повседневной работы.</p>
+                            <div class="product-bottom">
+                                <span class="price">1 490 ₽</span>
+                                <a href="#cart" class="buy-button">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <!-- Корзина -->
+            <section class="cart" id="cart">
+                <h2>Корзина</h2>
+                <p>Ваша корзина пока пуста.</p>
+                <p>Выберите понравившиеся товары в каталоге.</p>
+            </section>
+        </div>
+        <!-- Боковая панель -->
+        <aside class="sidebar">
+            <section class="sidebar-block">
+                <h2>Категории</h2>
+                <ul>
+                    <li><a href="#computers">Ноутбуки и компьютеры</a></li>
+                    <li><a href="#phones">Смартфоны</a></li>
+                    <li><a href="#accessories">Аксессуары</a></li>
+                    <li><a href="#catalog">Умные устройства</a></li>
+                </ul>
+            </section>
+            <section class="sidebar-block">
+                <h2>Преимущества</h2>
+                <ul>
+                    <li>Быстрая доставка</li>
+                    <li>Гарантия на товары</li>
+                    <li>Удобная оплата</li>
+                    <li>Поддержка покупателей</li>
+                </ul>
+            </section>
+            <section class="sidebar-block">
+                <h2>Специальное предложение</h2>
+                <p>Скидки до 15% на выбранные аксессуары!</p>
+            </section>
+        </aside>
+    </main>
+    <!-- Подвал сайта -->
+    <footer class="footer" id="contacts">
+        <div class="container footer-content">
+            <div>
+                <h2>TechStore</h2>
+                <p>Интернет-магазин современной техники.</p>
+            </div>
+            <div>
+                <h3>Контакты</h3>
+                <p>Телефон: +7 (902) 454-75-67</p>
+                <p>Email: leraarsaeva7@gmail.com</p>
+            </div>
+            <p class="copyright">
+                © 2026 TechStore. Все права защищены.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
