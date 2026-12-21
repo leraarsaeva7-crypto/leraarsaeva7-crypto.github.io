@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Новости города: события, общество, культура, спорт и городская жизнь.">
+  <title>Наш Город — городской новостной портал</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">НГ</div>
+        <div><h1>Наш Город</h1><p>Новости. Люди. События.</p></div>
+      </div>
+      <div class="header-info">
+        <p><span class="small-icon">▦</span> Вторник, 20 мая 2025</p>
+        <p><span class="small-icon">●</span> Москва</p>
+      </div>
+      <form class="search" action="#" method="get">
+        <label class="visually-hidden" for="search-news">Поиск по новостям</label>
+        <input id="search-news" type="search" placeholder="Поиск по новостям...">
+        <button type="submit" aria-label="Найти">⌕</button>
+      </form>
+    </header>
+
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a class="active" href="#home">Главная</a><a href="#latest">Новости</a><a href="#analytics">Аналитика</a><a href="#sport">Спорт</a><a href="#culture">Культура</a><a href="#society">Общество</a><a href="#about">О проекте</a><a href="#contacts">Контакты</a>
+    </nav>
+
+    <main id="home" class="content-layout">
+      <div class="main-column">
+        <section class="featured panel" aria-labelledby="featured-title">
+          <img class="featured-image" src="images/park.svg" alt="Новый городской парк с деревьями и дорожками">
+          <div class="featured-copy">
+            <span class="eyebrow">Главная новость</span>
+            <h2 id="featured-title">Новый парк откроется в этом году</h2>
+            <p>В городе продолжается масштабное благоустройство. В этом году планируется открытие нового парка с зонами отдыха, спортивными и детскими площадками.</p>
+            <div class="meta"><time datetime="2025-05-19">▣ &nbsp;19 мая 2025</time><span>▰ &nbsp;12</span><a href="#news-park">Читать далее&nbsp; →</a></div>
+          </div>
+        </section>
+
+        <section class="latest panel" id="latest" aria-labelledby="latest-title">
+          <div class="section-heading"><h2 id="latest-title">Последние новости</h2><a href="#all-news">Все новости →</a></div>
+          <div class="news-grid">
+            <article class="news-card" id="society"><img src="images/school.svg" alt="Современное здание школы"><div class="card-body"><span class="category">Общество</span><h3>В городе открыли новую школу</h3><div class="meta"><time datetime="2025-05-18">▣ 18 мая 2025</time><span>◉ 5</span></div></div></article>
+            <article class="news-card" id="culture"><img src="images/festival.svg" alt="Городской культурный фестиваль"><div class="card-body"><span class="category">Культура</span><h3>Стартует фестиваль искусств</h3><div class="meta"><time datetime="2025-05-17">▣ 17 мая 2025</time><span>◉ 8</span></div></div></article>
+            <article class="news-card" id="sport"><img src="images/sport.svg" alt="Спортивная команда на стадионе"><div class="card-body"><span class="category">Спорт</span><h3>Городская команда одержала победу</h3><div class="meta"><time datetime="2025-05-16">▣ 16 мая 2025</time><span>◉ 3</span></div></div></article>
+            <article class="news-card"><img src="images/economy.svg" alt="Городской деловой район"><div class="card-body"><span class="category">Экономика</span><h3>В регионе растет объем рабочих мест</h3><div class="meta"><time datetime="2025-05-15">▣ 15 мая 2025</time><span>◉ 6</span></div></div></article>
+            <article class="news-card"><img src="images/technology.svg" alt="Современные технологии и цифровые решения"><div class="card-body"><span class="category">Технологии</span><h3>Внедряются умные решения</h3><div class="meta"><time datetime="2025-05-14">▣ 14 мая 2025</time><span>◉ 4</span></div></div></article>
+            <article class="news-card"><img src="images/health.svg" alt="Медицинский центр"><div class="card-body"><span class="category">Здоровье</span><h3>Новая поликлиника начала прием пациентов</h3><div class="meta"><time datetime="2025-05-13">▣ 13 мая 2025</time><span>◉ 7</span></div></div></article>
+          </div>
+        </section>
+      </div>
+
+      <aside class="sidebar" aria-label="Дополнительная информация">
+        <section class="panel popular" aria-labelledby="popular-title"><h2 id="popular-title">Популярное</h2>
+          <article class="popular-item"><img src="images/park.svg" alt=""><div><h3>Развитие городской среды</h3><time datetime="2025-05-18">18 мая 2025</time></div></article>
+          <article class="popular-item"><img src="images/transport.svg" alt=""><div><h3>Как изменится транспорт</h3><time datetime="2025-05-17">17 мая 2025</time></div></article>
+          <article class="popular-item"><img src="images/festival.svg" alt=""><div><h3>Интервью с мэром</h3><time datetime="2025-05-16">16 мая 2025</time></div></article>
+          <article class="popular-item"><img src="images/economy.svg" alt=""><div><h3>Город будущего</h3><time datetime="2025-05-15">15 мая 2025</time></div></article>
+          <article class="popular-item"><img src="images/school.svg" alt=""><div><h3>Планы благоустройства</h3><time datetime="2025-05-14">14 мая 2025</time></div></article>
+        </section>
+        <section class="panel subscribe" aria-labelledby="subscribe-title"><h2 id="subscribe-title">✉ Подписка на новости</h2><p>Будьте в курсе самых важных событий города</p><form action="#" method="post"><label class="visually-hidden" for="email">Ваш e-mail</label><input id="email" type="email" placeholder="Ваш e-mail"><button type="submit">Подписаться</button></form></section>
+        <section class="panel weather" aria-labelledby="weather-title"><h2 id="weather-title">Погода в городе</h2><div class="weather-main"><span class="weather-symbol">☀</span><strong>+18°</strong><span>Переменная<br>облачность</span></div><div class="weather-details"><span>Влажность<br><b>62%</b></span><span>Ветер<br><b>3 м/с</b></span><span>Давление<br><b>745 мм</b></span></div></section>
+      </aside>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <div class="footer-about"><div class="footer-brand"><span class="brand-mark">НГ</span><div><h2>Наш Город</h2><p>Новости. Люди. События.</p></div></div><p>Мы рассказываем о важном. Для тех, кто любит свой город.</p><div class="socials" aria-label="Социальные сети"><a href="#social" aria-label="ВКонтакте">vk</a><a href="#social" aria-label="Telegram">tg</a><a href="#social" aria-label="Видео">▶</a><a href="#social" aria-label="Сообщество">●</a></div></div>
+      <div><h3>Разделы</h3><a href="#latest">Новости</a><a href="#analytics">Аналитика</a><a href="#sport">Спорт</a><a href="#culture">Культура</a><a href="#society">Общество</a><a href="#economy">Экономика</a></div>
+      <div id="about"><h3>О проекте</h3><a href="#about">Наша команда</a><a href="#about">Редакционная политика</a><a href="#about">Реклама</a><a href="#about">Контакты</a></div>
+      <div><h3>Контакты</h3><p>⌖ &nbsp;Москва, ул. Пушкина, д. 1</p><p>☎ &nbsp;+7 (495) 123-45-67</p><p>✉ &nbsp;info@нашгород.рф</p><p>◷ &nbsp;Пн–Пт: 9:00 – 18:00</p></div>
+      <div class="footer-bottom"><span>© 2025 Наш Город. Все права защищены.</span><span><a href="#map">Карта сайта</a><a href="#privacy">Политика конфиденциальности</a><a href="#terms">Пользовательское соглашение</a></span></div>
+    </footer>
+  </div>
+</body>
+</html>
